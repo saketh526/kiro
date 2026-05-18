@@ -1,0 +1,80 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #000;
+  color: #ffcc00;
+  font-family: 'Courier New', Courier, monospace;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 2.5rem;
+  letter-spacing: 8px;
+  color: #ffcc00;
+  text-shadow: 0 0 10px #ffcc00, 0 0 20px #ff8800;
+}
+
+.hud {
+  display: flex;
+  gap: 30px;
+  font-size: 1.1rem;
+  color: #fff;
+}
+
+.hud-item {
+  letter-spacing: 2px;
+}
+
+#score, #high-score {
+  color: #ffcc00;
+}
+
+#lives {
+  color: #ff5555;
+}
+
+canvas {
+  background: #000;
+  border: 2px solid #2121de;
+  box-shadow: 0 0 20px rgba(33, 33, 222, 0.6);
+  display: block;
+}
+
+.message {
+  position: absolute;
+  font-size: 2rem;
+  color: #ffcc00;
+  text-shadow: 0 0 10px #000;
+  letter-spacing: 4px;
+  pointer-events: none;
+}
+
+.message.hidden {
+  display: none;
+}
+
+.controls {
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.controls strong {
+  color: #ffcc00;
+}

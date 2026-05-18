@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pac-Man</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="game-container">
+    <h1>PAC-MAN</h1>
+    <div class="hud">
+      <div class="hud-item">SCORE: <span id="score">0</span></div>
+      <div class="hud-item">HIGH: <span id="high-score">0</span></div>
+      <div class="hud-item">LIVES: <span id="lives">3</span></div>
+    </div>
+    <canvas id="game" width="448" height="496"></canvas>
+    <div id="message" class="message hidden"></div>
+    <div class="controls">
+      <p>Use <strong>Arrow Keys</strong> or <strong>WASD</strong> to move</p>
+      <p>Press <strong>Space</strong> to start / restart</p>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
